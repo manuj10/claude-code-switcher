@@ -2,7 +2,7 @@
   "name": "claude-code-switcher",
   "displayName": "Claude Code Switcher",
   "description": "Quickly switch Claude Code between Pro/Max subscription and API Key mode with a single click",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "repository": {
     "type": "git",
