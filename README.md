@@ -47,20 +47,23 @@ Claude Code uses different auth methods — your Pro/Max subscription or an API 
 
 ## Installation
 
-### From VSIX file
+### From VS Code Marketplace (Recommended)
 
-1. Download the `.vsix` file
-2. In VS Code, open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
-3. Run **"Extensions: Install from VSIX..."**
-4. Select the downloaded file
+1. Open VS Code
+2. Go to Extensions (`Cmd+Shift+X`)
+3. Search for **"Claude Code Switcher"**
+4. Click **Install**
+
+Or install directly from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=Manuj.claude-code-switcher).
 
 ### From source
 
 ```bash
+git clone https://github.com/manuj10/claude-code-switcher.git
 cd claude-code-switcher
 npm install
 npm run package
-# Then install the generated .vsix file
+# Then install the generated .vsix file via "Extensions: Install from VSIX..."
 ```
 
 ## Usage
