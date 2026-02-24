@@ -1,0 +1,82 @@
+{
+  "name": "claude-code-switcher",
+  "displayName": "Claude Code Switcher",
+  "description": "Quickly switch Claude Code between Pro/Max subscription and API Key mode with a single click",
+  "version": "1.0.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manuj10/claude-code-switcher"
+  },
+  "publisher": "Manuj",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "anthropic",
+    "ai",
+    "switcher"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "icon": "icon.png",
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeSwitcher.toggleMode",
+        "title": "Claude Code: Toggle Auth Mode"
+      },
+      {
+        "command": "claudeSwitcher.switchToPro",
+        "title": "Claude Code: Switch to Pro/Max Plan"
+      },
+      {
+        "command": "claudeSwitcher.switchToApi",
+        "title": "Claude Code: Switch to API Key"
+      },
+      {
+        "command": "claudeSwitcher.setApiKey",
+        "title": "Claude Code: Set API Key"
+      },
+      {
+        "command": "claudeSwitcher.clearApiKey",
+        "title": "Claude Code: Clear API Key"
+      },
+      {
+        "command": "claudeSwitcher.showStatus",
+        "title": "Claude Code: Show Current Auth Mode"
+      }
+    ],
+    "configuration": {
+      "title": "Claude Code Switcher",
+      "properties": {
+        "claudeSwitcher.apiKey": {
+          "type": "string",
+          "default": "",
+          "description": "Your Anthropic API key. Stored in VS Code settings.",
+          "scope": "application"
+        },
+        "claudeSwitcher.currentMode": {
+          "type": "string",
+          "default": "pro",
+          "enum": ["pro", "api"],
+          "description": "Current auth mode (managed by the extension).",
+          "scope": "application"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "npx @vscode/vsce package --allow-missing-repository"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^2.22.0"
+  }
+}
